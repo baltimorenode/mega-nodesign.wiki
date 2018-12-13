@@ -3,6 +3,8 @@
 ### Power Supply:
 The large blue power supply provides 5v to the light board and the Arduino Mega.
 
+![PSU](https://github.com/baltimorenode/mega-nodesign/blob/master/Docs/PSU.jpg?s=200)
+
 ### Display Board:
 GE G35 Light strings are formed into a 24 row by 48 column display board.
 
