@@ -3,7 +3,7 @@
 ### Power Supply:
 The large blue power supply provides 5v to the light board and the Arduino Mega.
 
-![PSU](https://github.com/baltimorenode/mega-nodesign/blob/master/Docs/PSU.jpg?s=200)
+<img src="https://github.com/baltimorenode/mega-nodesign/blob/master/Docs/PSU.jpg" alt="PSU" width="200px" height="200px">
 
 ### Display Board:
 GE G35 Light strings are formed into a 24 row by 48 column display board.
@@ -13,6 +13,8 @@ There are 48 lines of 24 G35 Christmas lights connected to an Arduino Mega. The 
 
 ### Ports:
 The following AVR ports are completely used for the display - A B C F K L
+
+<img src="https://github.com/baltimorenode/mega-nodesign/blob/master/Docs/Mega.jpg" alt="Arduino Mega wiring" width="200px" height="200px">
 
 ### Pins:
 string : pin
