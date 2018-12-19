@@ -62,7 +62,7 @@ void Load_Logo();
 ***
 
 ```c
-void Put_Char(row, col, letter, color);
+void Put_Char(int row, int col, char letter, unsigned int color);
 ```
  Puts a 5x8 pixel font image of color into the frame buffer based on the 3 row by 8 column font of letter. The background of the text is BLACK.
 
