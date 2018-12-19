@@ -1,5 +1,7 @@
 # Tools
 
+The current support tools are all coded using Python
+
 ## Usage
 ### image_send
 used to send a single image to the sign over the serial port
