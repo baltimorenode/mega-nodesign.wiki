@@ -3,6 +3,9 @@
 The current support tools are all coded using Python
 
 ## Usage
+### Mega-nodesign_Pixelflut
+Turns the sign into a Pixelflut target
+
 ### image_send
 used to send a single image to the sign over the serial port
 
