@@ -6,7 +6,8 @@ The large blue power supply provides 5v to the light board and the Arduino Mega.
 <img src="https://github.com/baltimorenode/mega-nodesign/blob/master/Docs/PSU.jpg" alt="PSU" width="200px" height="200px">
 
 ### New Multiple PSU:
-Will now have 1 PSU per 4 G35 strings.
+There are now 6 PSUs, 1 per 4 G35 strings.
+Power to the Arduino Mega bypasses the relay board.
 
 ### Display Board:
 GE G35 Light strings are formed into a 24 row by 48 column display board.
@@ -20,13 +21,15 @@ The following AVR ports are completely used for the display - A B C F K L
 <img src="https://github.com/baltimorenode/mega-nodesign/blob/master/Docs/Mega.jpg" alt="Arduino Mega wiring" width="200px" height="200px">
 
 ### Pins:
-| string | pin | note |
-|--------|-----|------|
-|power relay | |
-|input latch | |
-|gamepad A | |
-|gamepad B | |
-|1 | 22 |		PORTA  
+| string | pin | notes |
+|--------|-----|-------|
+pow1 | 14 | to relay board
+pow2 | 15 | 
+pow3 | 16 | 
+pow4 | 17 | 
+pow5 | 18 | 
+pow6 | 19 | 
+1 | 22 |		PORTA  
 2 | 23  
 3 | 24  
 4 | 25  
@@ -83,6 +86,8 @@ The first 1248 bytes of the EEPROM are filled with the Baltimore Node logo. The 
 
 ### Color Constants:
 All colors are represented by the LS12B of an unsigned int. Format – 4 Brightness, 4b Blue, 4b Green, 4b Red.
+
+The following color constants have been added for ease of use.
 
 **<strong color="red">RED</strong>**  
 **BLUE**  
